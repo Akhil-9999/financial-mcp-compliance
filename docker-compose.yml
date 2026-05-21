@@ -1,0 +1,21 @@
+# Local stack: the Financial Data MCP server (OAuth 2.0 + RBAC + MCP transport).
+#   docker compose up --build
+services:
+  mcp-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: financial-mcp-server:local
+    ports:
+      - "8080:8080"
+    environment:
+      DATA_PROVIDER: ${DATA_PROVIDER:-mock}
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET in your .env}
+      JWT_ISSUER: financial-mcp
+      ACCESS_TOKEN_TTL_SECONDS: "3600"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/healthz"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 20s

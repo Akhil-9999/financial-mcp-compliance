@@ -1,0 +1,5 @@
+# Development + CI dependencies (installed on top of requirements.txt).
+-r requirements.txt
+
+pytest>=8.3.0
+ruff>=0.8.0

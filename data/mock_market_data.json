@@ -1,0 +1,147 @@
+{
+  "_comment": "Deterministic mock market data for offline development, tests, and evals. Figures are illustrative, not live market data.",
+  "as_of": "2025-05-30",
+  "securities": {
+    "AAPL": {
+      "name": "Apple Inc.",
+      "sector": "Technology",
+      "industry": "Consumer Electronics",
+      "exchange": "NASDAQ",
+      "employees": 164000,
+      "description": "Designs and sells smartphones, personal computers, tablets, wearables, and related services.",
+      "price": 212.45, "change": 1.85, "change_percent": 0.88,
+      "volume": 48213900, "market_cap": 3210000000000,
+      "fiscal_year": 2024,
+      "revenue": 391035000000, "net_income": 93736000000,
+      "total_assets": 364980000000, "total_liabilities": 308030000000, "eps": 6.08,
+      "dividends": [
+        {"ex_date": "2024-02-09", "amount": 0.24},
+        {"ex_date": "2024-05-10", "amount": 0.25},
+        {"ex_date": "2024-08-12", "amount": 0.25},
+        {"ex_date": "2024-11-08", "amount": 0.25}
+      ]
+    },
+    "MSFT": {
+      "name": "Microsoft Corporation",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "exchange": "NASDAQ",
+      "employees": 228000,
+      "description": "Develops and licenses software, cloud services, devices, and enterprise solutions.",
+      "price": 462.10, "change": -2.40, "change_percent": -0.52,
+      "volume": 19840100, "market_cap": 3430000000000,
+      "fiscal_year": 2024,
+      "revenue": 245122000000, "net_income": 88136000000,
+      "total_assets": 512163000000, "total_liabilities": 243686000000, "eps": 11.80,
+      "dividends": [
+        {"ex_date": "2024-02-14", "amount": 0.75},
+        {"ex_date": "2024-05-15", "amount": 0.75},
+        {"ex_date": "2024-08-15", "amount": 0.75},
+        {"ex_date": "2024-11-21", "amount": 0.83}
+      ]
+    },
+    "GOOGL": {
+      "name": "Alphabet Inc.",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "exchange": "NASDAQ",
+      "employees": 181000,
+      "description": "Operates Google Search, advertising, YouTube, Android, and Google Cloud.",
+      "price": 174.30, "change": 0.95, "change_percent": 0.55,
+      "volume": 27510400, "market_cap": 2130000000000,
+      "fiscal_year": 2024,
+      "revenue": 350018000000, "net_income": 100118000000,
+      "total_assets": 450256000000, "total_liabilities": 119013000000, "eps": 8.04,
+      "dividends": [
+        {"ex_date": "2024-06-10", "amount": 0.20},
+        {"ex_date": "2024-09-09", "amount": 0.20},
+        {"ex_date": "2024-12-09", "amount": 0.20}
+      ]
+    },
+    "AMZN": {
+      "name": "Amazon.com, Inc.",
+      "sector": "Consumer Discretionary",
+      "industry": "Internet Retail",
+      "exchange": "NASDAQ",
+      "employees": 1551000,
+      "description": "Operates online retail marketplaces, Amazon Web Services, and digital media services.",
+      "price": 207.80, "change": 3.10, "change_percent": 1.51,
+      "volume": 33920700, "market_cap": 2180000000000,
+      "fiscal_year": 2024,
+      "revenue": 637959000000, "net_income": 59248000000,
+      "total_assets": 624894000000, "total_liabilities": 338924000000, "eps": 5.53,
+      "dividends": []
+    },
+    "NVDA": {
+      "name": "NVIDIA Corporation",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "exchange": "NASDAQ",
+      "employees": 29600,
+      "description": "Designs graphics processing units and accelerated computing platforms for AI and gaming.",
+      "price": 135.40, "change": 4.65, "change_percent": 3.56,
+      "volume": 312408000, "market_cap": 3320000000000,
+      "fiscal_year": 2024,
+      "revenue": 130497000000, "net_income": 72880000000,
+      "total_assets": 111601000000, "total_liabilities": 32274000000, "eps": 2.94,
+      "dividends": [
+        {"ex_date": "2024-03-13", "amount": 0.01},
+        {"ex_date": "2024-06-11", "amount": 0.01},
+        {"ex_date": "2024-09-12", "amount": 0.01},
+        {"ex_date": "2024-12-05", "amount": 0.01}
+      ]
+    },
+    "TSLA": {
+      "name": "Tesla, Inc.",
+      "sector": "Consumer Discretionary",
+      "industry": "Auto Manufacturers",
+      "exchange": "NASDAQ",
+      "employees": 125665,
+      "description": "Designs, manufactures, and sells electric vehicles, energy generation, and storage systems.",
+      "price": 346.20, "change": -8.75, "change_percent": -2.46,
+      "volume": 98221500, "market_cap": 1110000000000,
+      "fiscal_year": 2024,
+      "revenue": 97690000000, "net_income": 7153000000,
+      "total_assets": 122070000000, "total_liabilities": 48390000000, "eps": 2.04,
+      "dividends": []
+    },
+    "JPM": {
+      "name": "JPMorgan Chase & Co.",
+      "sector": "Financials",
+      "industry": "Banks - Diversified",
+      "exchange": "NYSE",
+      "employees": 317233,
+      "description": "Provides investment banking, consumer banking, commercial banking, and asset management.",
+      "price": 268.55, "change": 1.20, "change_percent": 0.45,
+      "volume": 8120300, "market_cap": 751000000000,
+      "fiscal_year": 2024,
+      "revenue": 177556000000, "net_income": 58471000000,
+      "total_assets": 4002814000000, "total_liabilities": 3657687000000, "eps": 20.45,
+      "dividends": [
+        {"ex_date": "2024-01-05", "amount": 1.05},
+        {"ex_date": "2024-04-05", "amount": 1.15},
+        {"ex_date": "2024-07-05", "amount": 1.15},
+        {"ex_date": "2024-10-04", "amount": 1.25}
+      ]
+    },
+    "XOM": {
+      "name": "Exxon Mobil Corporation",
+      "sector": "Energy",
+      "industry": "Oil & Gas Integrated",
+      "exchange": "NYSE",
+      "employees": 61500,
+      "description": "Explores for, produces, and refines crude oil and natural gas worldwide.",
+      "price": 104.85, "change": -0.65, "change_percent": -0.62,
+      "volume": 15330800, "market_cap": 462000000000,
+      "fiscal_year": 2024,
+      "revenue": 339247000000, "net_income": 33680000000,
+      "total_assets": 453475000000, "total_liabilities": 163779000000, "eps": 7.84,
+      "dividends": [
+        {"ex_date": "2024-02-13", "amount": 0.95},
+        {"ex_date": "2024-05-14", "amount": 0.95},
+        {"ex_date": "2024-08-14", "amount": 0.95},
+        {"ex_date": "2024-11-13", "amount": 0.99}
+      ]
+    }
+  }
+}

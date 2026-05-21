@@ -1,0 +1,55 @@
+# Compliance rule book consumed by the compliance agent and the
+# compliance-scoped MCP tools. Illustrative data for a fictional asset manager.
+
+restricted_securities:
+  - symbol: TSLA
+    reason: "Active investment-banking engagement; firm-wide trading restriction."
+    since: "2025-03-01"
+  - symbol: XOM
+    reason: "ESG mandate exclusion; flagged for ESG-restricted funds."
+    since: "2024-11-15"
+
+position_limits:
+  - fund: "Growth Fund"
+    max_single_position_pct: 8.0
+    max_sector_pct: 35.0
+  - fund: "ESG Fund"
+    max_single_position_pct: 5.0
+    max_sector_pct: 25.0
+  - fund: "Balanced Fund"
+    max_single_position_pct: 10.0
+    max_sector_pct: 40.0
+  - fund: "Income Fund"
+    max_single_position_pct: 6.0
+    max_sector_pct: 30.0
+
+disclosure_thresholds:
+  beneficial_ownership_pct: 5.0      # Schedule 13D/G filing threshold
+  large_trader_volume: 2000000       # shares/day triggering large-trader reporting
+
+rules:
+  - id: "RULE-001"
+    title: "Restricted list prohibition"
+    text: >
+      No fund may initiate or increase a position in a security that appears on
+      the firm's restricted securities list.
+  - id: "RULE-002"
+    title: "Single-position concentration limit"
+    text: >
+      A single security may not exceed the fund's max_single_position_pct of net
+      asset value after a proposed trade.
+  - id: "RULE-003"
+    title: "Sector concentration limit"
+    text: >
+      Aggregate exposure to any one GICS sector may not exceed the fund's
+      max_sector_pct of net asset value.
+  - id: "RULE-004"
+    title: "Beneficial ownership disclosure"
+    text: >
+      Crossing 5% beneficial ownership of a single issuer requires a Schedule
+      13D/G filing within the regulatory deadline.
+  - id: "RULE-005"
+    title: "ESG mandate exclusion"
+    text: >
+      ESG-mandated funds may not hold securities flagged for ESG exclusion on
+      the restricted securities list.

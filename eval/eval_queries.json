@@ -1,0 +1,29 @@
+{
+  "description": "Tool-selection eval set. Each query has exactly one correct tool. The set is intentionally phrased the way real users ask, so vague tool descriptions cause confusion between sibling tools (quote vs history vs financials; search vs restricted list).",
+  "queries": [
+    {"query": "What is Apple trading at right now?", "expected_tool": "get_stock_quote"},
+    {"query": "Give me the current price and day change for NVDA.", "expected_tool": "get_stock_quote"},
+    {"query": "How much is one share of MSFT worth today?", "expected_tool": "get_stock_quote"},
+    {"query": "Show me how Tesla's stock has moved over the past 6 months.", "expected_tool": "get_price_history"},
+    {"query": "I need the daily closing prices for AMZN for the last year.", "expected_tool": "get_price_history"},
+    {"query": "Plot NVDA's price trend over the past three months.", "expected_tool": "get_price_history"},
+    {"query": "What sector and industry is JPMorgan in?", "expected_tool": "get_company_profile"},
+    {"query": "Tell me what Exxon Mobil does as a business.", "expected_tool": "get_company_profile"},
+    {"query": "Which exchange is Alphabet listed on and how many employees does it have?", "expected_tool": "get_company_profile"},
+    {"query": "What was Apple's revenue and net income last fiscal year?", "expected_tool": "get_company_financials"},
+    {"query": "Give me Microsoft's earnings per share and profit margin.", "expected_tool": "get_company_financials"},
+    {"query": "How much in total assets and liabilities does JPMorgan report?", "expected_tool": "get_company_financials"},
+    {"query": "What dividends has Exxon paid over the past year?", "expected_tool": "get_dividend_history"},
+    {"query": "What is the trailing dividend yield on MSFT?", "expected_tool": "get_dividend_history"},
+    {"query": "List Apple's recent dividend payment dates and amounts.", "expected_tool": "get_dividend_history"},
+    {"query": "What is the ticker symbol for Amazon?", "expected_tool": "search_symbols"},
+    {"query": "Find the stock symbol for the company called Nvidia.", "expected_tool": "search_symbols"},
+    {"query": "I don't know the ticker — look up the symbol for Tesla.", "expected_tool": "search_symbols"},
+    {"query": "Which securities are on the firm's restricted trading list?", "expected_tool": "list_restricted_securities"},
+    {"query": "Show me every ticker we are currently prohibited from trading.", "expected_tool": "list_restricted_securities"},
+    {"query": "Is there a restricted list I should check before placing trades?", "expected_tool": "list_restricted_securities"},
+    {"query": "What is the maximum single-position size allowed for the Growth Fund?", "expected_tool": "get_position_limits"},
+    {"query": "What are the concentration limits for the ESG Fund?", "expected_tool": "get_position_limits"},
+    {"query": "How much exposure to one sector can the Balanced Fund hold?", "expected_tool": "get_position_limits"}
+  ]
+}
